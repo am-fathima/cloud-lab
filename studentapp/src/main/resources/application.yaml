@@ -3,9 +3,9 @@ spring:
     name: studentapp
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/studentdb
+    url: jdbc:postgresql://cloud-postgres-lab3.clegcom6myfm.ap-southeast-2.rds.amazonaws.com:5432/studentdb
     username: postgres
-    password: 1234
+    password: 12345aws
 
   jpa:
     hibernate:
